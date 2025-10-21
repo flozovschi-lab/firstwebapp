@@ -1,0 +1,1 @@
+import { NextResponse } from 'next/server';export async function POST(req){const res=NextResponse.json({ok:true});res.cookies.set('demo_session','user',{httpOnly:true,sameSite:'lax',path:'/'});return res;}

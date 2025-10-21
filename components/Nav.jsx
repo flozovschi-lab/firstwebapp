@@ -1,0 +1,1 @@
+export default function Nav(){return(<header className='card'><div className='max-w-5xl mx-auto flex justify-between'><b>SEOgaps</b><nav className='hidden sm:flex gap-3 text-sm text-zinc-300'><a href='/'>Home</a><a href='/dashboard'>Dashboard</a></nav></div></header>);}

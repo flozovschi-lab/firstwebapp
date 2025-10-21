@@ -1,0 +1,1 @@
+import { NextResponse } from 'next/server';export const runtime='nodejs';export async function POST(req){const raw=await req.text();/* TODO: verify with PayPal, update order */return new NextResponse('OK',{status:200});}

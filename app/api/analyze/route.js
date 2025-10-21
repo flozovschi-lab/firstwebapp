@@ -1,0 +1,1 @@
+import { NextResponse } from 'next/server';import { analyzeWithClaude } from '../../../lib/anthropic';export async function POST(req){const body=await req.json();const res=await analyzeWithClaude(body||{});return NextResponse.json(res);}

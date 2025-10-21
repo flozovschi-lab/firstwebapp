@@ -1,0 +1,1 @@
+import '../styles/globals.css';export const metadata={title:'SEOgaps',description:'AI SEO gap analyzer'};export default function Root({children}){return(<html lang='en'><body>{children}</body></html>);}
